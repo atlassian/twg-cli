@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: TWG CLI feedback form
+    url: https://customerfeedback.atlassian.net/servicedesk/customer/portal/4922/create/5988
+    about: Send feedback directly to the TWG CLI team. For an existing GitHub issue, include its public URL.
   - name: Security vulnerability
     url: https://www.atlassian.com/trust/security/vulnerability-disclosure-policy
     about: Do not file public issues for vulnerabilities or secrets.

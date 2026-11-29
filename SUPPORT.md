@@ -16,5 +16,13 @@ issue with the closest matching template.
 Do not include tokens, private URLs, customer data, internal links, or proprietary
 content in public issues or discussions.
 
-Public issues are intake and discussion. Atlassian may mirror accepted work into
-private engineering systems when implementation planning is needed.
+To send feedback directly to the TWG CLI team, use the
+[feedback form](https://customerfeedback.atlassian.net/servicedesk/customer/portal/4922/create/5988).
+You can also prefill the form from the CLI.
+
+```bash
+twg submit-feedback --summary "<short title>"
+```
+
+Review the form, provide an email if needed, complete reCAPTCHA, and submit.
+If a GitHub issue already exists, include its public URL in the feedback.
