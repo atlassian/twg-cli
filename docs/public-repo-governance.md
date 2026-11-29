@@ -83,6 +83,19 @@ Maintainers should:
   security, release notes, skills, plugins, or issue intake.
 - Avoid public roadmap language unless PM explicitly approves it.
 
+When routing an issue to the TWG CLI feedback queue, check for an existing
+request using the GitHub issue URL. Include that URL and a short, reviewed
+summary in the feedback form. Record the request reference in the queue or
+another private tracking surface. Once the request is confirmed, the public
+issue can say it was forwarded to the TWG CLI feedback queue.
+
+An automated handoff would need a separately approved design. A maintainer
+could apply a label to authorize an authenticated integration to send the
+GitHub issue URL and a reviewed summary to a supported queue API. Keep queue
+credentials in the service that submits the request. Use the GitHub issue URL
+to deduplicate retries, confirm creation before reporting status, and publish
+only a generic acknowledgment or a link explicitly approved for public access.
+
 ## Release And Changelog Workflow
 
 Public release updates should describe user-facing value:
