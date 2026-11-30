@@ -284,6 +284,9 @@ twg auth profile list
 <p>It does not install upgrades automatically. You can manage it in <strong>System Settings &gt; General &gt; Login Items &amp; Extensions</strong>.</p>
 </aside>
 <p>Every 12 minutes, upkeep checks OAuth credentials for all profiles. It checks for CLI upgrades at most once a day and sends limited reminders to run <code>twg upgrade</code> when one is available. It never downloads or installs upgrades automatically.</p>
+<p>Use <code>twg upkeep enable --no-upgrade-notifications</code> to mute desktop reminders about new versions. OAuth refresh and alerts for repeated upgrade-check failures continue. Use <code>twg upkeep enable --upgrade-notifications</code> to resume the reminders.</p>
+<p>On macOS, TWG sends desktop upkeep notifications through AppleScript. If Notification Center shows <strong>Script Editor</strong> as the sender, the title and message identify the reminder as coming from TWG upkeep. This reminder is separate from the macOS background item notice.</p>
+<p>In <code>twg upkeep status -o json</code>, <code>data.upgradeNotifications</code> is <code>false</code> when new-version reminders are muted. Any saved pending version, reminder date, or count describes a paused campaign.</p>
 <p>Use these commands to inspect, run, or remove it:</p>
 <pre><code class="language-bash">twg upkeep status
 twg upkeep run
@@ -333,7 +336,7 @@ clipboard, update or unset the old environment token so commands use the replace
 </ul>
 
       <footer class="source-footer">
-        Generated from atlassian/twg-cli 1745ca3fecb8 (2026-11-30T03:27:50+00:00).
+        Generated from atlassian/twg-cli c3a98587b477 (2026-11-30T03:35:28+00:00).
       </footer>
     </main>
   </div>

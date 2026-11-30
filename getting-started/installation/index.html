@@ -234,7 +234,7 @@ twg jira --help
 <pre><code class="language-bash">twg upgrade
 </code></pre>
 <p>TWG CLI checks for upgrades during normal use and notifies you when a new version is available.</p>
-<p>Scheduled upkeep also sends desktop upgrade notifications titled <strong>Atlassian Teamwork Graph CLI (twg)</strong>. The message names the scheduled upkeep job as the source and includes <code>twg upgrade</code> and <code>twg upkeep disable</code>. To stop scheduled OAuth maintenance and desktop notifications, run <code>twg upkeep disable</code>.</p>
+<p>Scheduled upkeep also sends desktop reminders about new versions titled <strong>Atlassian Teamwork Graph CLI (twg)</strong>. The message names the scheduled upkeep job as the source and includes <code>twg upgrade</code>. Use <code>twg upkeep enable --no-upgrade-notifications</code> to mute desktop reminders about new versions. OAuth refresh and alerts for repeated upgrade-check failures continue. Use <code>twg upkeep enable --upgrade-notifications</code> to resume the reminders.</p>
 <h2 id="uninstall">Uninstall</h2>
 <p>Preview the files and configs that would be removed:</p>
 <pre><code class="language-bash">twg uninstall --dry-run
@@ -274,7 +274,7 @@ twg jira --help
 </ul>
 
       <footer class="source-footer">
-        Generated from atlassian/twg-cli 1745ca3fecb8 (2026-11-30T03:27:50+00:00).
+        Generated from atlassian/twg-cli c3a98587b477 (2026-11-30T03:35:28+00:00).
       </footer>
     </main>
   </div>
