@@ -1,7 +1,7 @@
 {
   "sourceBranch": "main",
-  "sourceCommit": "9b236190650ca7aef0941b2fedc0d7dd7c72b7ea",
-  "sourceCommitDate": "2026-12-22T17:51:54+00:00",
+  "sourceCommit": "b6a4107b2ad9b4c30db83f1fdf96a4973d85bccc",
+  "sourceCommitDate": "2026-12-23T02:56:51+00:00",
   "sourcePath": "dac/content/cloud/twg-cli",
   "sourceRepo": "atlassian/twg-cli"
 }
